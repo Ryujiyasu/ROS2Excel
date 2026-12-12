@@ -263,3 +263,7 @@ powershell -ExecutionPolicy Bypass -File .\tools\timer_test.ps1
 - WSL の ROS 2 にはマルチキャストが届かないので、SPDP を最初の 1 通だけユニキャストで返していると、それを取りこぼしたときに相手が Excel に気づきません。3 秒ごとの告知で、知っている相手にはユニキャストでも送るようにしました。また、PC が重いと SEDP をまとめて受けたときに処理が詰まり、UDP の受信バッファがあふれます。0.1 秒以上かかったメッセージは、「ログ」シートの G 列に内訳を残します
 - `recvfrom` の失敗理由は `WSAGetLastError` ではなく `Err.LastDllError` で取ります。VBA は Declare の呼び出しの直後に GetLastError を退避しますが、その後 VBA 自身が値を書き換えることがあるためです
 - 軌跡のセルは数値 1、亀のセルは文字 (🐢) です。表示形式 `;;;@` で数値だけを見えなくし、条件付き書式の `ISTEXT` と `=1` で色を分けます
+
+## ライセンス
+
+[MIT](LICENSE)

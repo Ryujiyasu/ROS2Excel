@@ -269,3 +269,7 @@ powershell -ExecutionPolicy Bypass -File .\tools\timer_test.ps1
 - Read the `recvfrom` failure reason from `Err.LastDllError`, not `WSAGetLastError`: VBA saves GetLastError right after a `Declare` call, but may overwrite the live value afterwards
 - Trail cells hold the number 1 and the turtle cell holds text (🐢). The number format `;;;@` hides numbers only, and conditional formats `ISTEXT` and `=1` color them
 
+
+## License
+
+[MIT](LICENSE)
