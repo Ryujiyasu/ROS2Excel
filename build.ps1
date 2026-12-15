@@ -14,6 +14,7 @@ $utf8 = New-Object Text.UTF8Encoding($false)
 # (Workbook.RemovePersonalInformation hangs the hidden Excel on SaveAs, so edit docProps/core.xml instead.)
 function Clear-Author([string]$path) {
     Add-Type -AssemblyName System.IO.Compression
+    Add-Type -AssemblyName System.IO.Compression.FileSystem   # ZipFile lives here
     $zip = [IO.Compression.ZipFile]::Open($path, 'Update')
     try {
         $e = $zip.GetEntry('docProps/core.xml')
